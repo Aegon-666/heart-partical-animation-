@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Particle Animation</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #000;
+            overflow: hidden;
+        }
+        svg {
+            position: absolute;
+            width: 0;
+            height: 0;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الـ SVG الضروري باش الكود ديالك يقرا منو النقط ديال القلب -->
+    <svg viewBox="0 0 300 300">
+        <path id="heart-path" d="M150,45 C150,45 120,15 75,15 C33.5,15 0,48.5 0,90 C0,150 105,215 150,255 C195,215 300,150 300,90 C300,48.5 266.5,15 225,15 C180,15 150,45 150,45 Z" />
+    </svg>
+
+    <!-- 1. كنشارجيوا المكاتب هما اللولين -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- 2. عاد كنستدعيوا الملف ديالك h.js -->
+    <script src="h.js"></script>
+</body>
+</html>
